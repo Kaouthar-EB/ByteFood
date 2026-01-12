@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#F54749</color> <!-- Changed to Red Neon -->
+    <color name="primary_dark">#D1383A</color> <!-- Darker Red -->
+    <color name="primary_light">#FF7A7C</color> <!-- Lighter Red -->
+    <color name="accent">#F54749</color> <!-- Changed to Red Neon -->
+    
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#F54749</color> <!-- Changed to Red Neon -->
+    
+    <color name="divider">#E0E0E0</color>
+    
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    
+    <color name="bg_dark">#1F1D2B</color>
+    <color name="card_dark">#252836</color>
+    <color name="primary_red">#F54749</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_grey">#9E9E9E</color>
+    <color name="search_bg">#2A2C36</color>
+    <color name="orange_rating">#F54749</color> <!-- Changed to Red Neon -->
+</resources>
